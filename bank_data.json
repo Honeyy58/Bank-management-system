@@ -1,0 +1,83 @@
+{
+  "accounts": {
+    "ACC2759287424": {
+      "account_number": "ACC2759287424",
+      "name": "honey atalkar",
+      "email": "honey",
+      "phone": "9876545678",
+      "type": "Savings",
+      "pin": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "balance": 10000.0,
+      "status": "Active",
+      "created_at": "2026-06-13 03:52:53",
+      "transactions": [
+        {
+          "id": "TXN60198422",
+          "type": "CREDIT",
+          "amount": 10000.0,
+          "description": "Account opening deposit",
+          "balance_after": 10000.0,
+          "timestamp": "2026-06-13 03:52:53"
+        }
+      ]
+    },
+    "ACC2882235700": {
+      "account_number": "ACC2882235700",
+      "name": "Honey Atalkar",
+      "email": "honeyatalkar14@gmail.com",
+      "phone": "9349097654",
+      "type": "Savings",
+      "pin": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "balance": 8700.0,
+      "status": "Active",
+      "created_at": "2026-06-13 04:56:15",
+      "transactions": [
+        {
+          "id": "TXN03394731",
+          "type": "CREDIT",
+          "amount": 10000.0,
+          "description": "Account opening deposit",
+          "balance_after": 10000.0,
+          "timestamp": "2026-06-13 04:56:15"
+        },
+        {
+          "id": "TXN57620330",
+          "type": "CREDIT",
+          "amount": 200.01,
+          "description": "Cash Deposit",
+          "balance_after": 10200.01,
+          "timestamp": "2026-06-13 05:00:15"
+        },
+        {
+          "id": "TXN34922110",
+          "type": "DEBIT",
+          "amount": 1500.01,
+          "description": "Cash Withdrawal",
+          "balance_after": 8700.0,
+          "timestamp": "2026-06-13 05:00:34"
+        }
+      ]
+    },
+    "ACC7356416076": {
+      "account_number": "ACC7356416076",
+      "name": "sona ",
+      "email": "sonam@gamil.com",
+      "phone": "1234567890",
+      "type": "Savings",
+      "pin": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "balance": 50000.0,
+      "status": "Active",
+      "created_at": "2026-06-13 04:59:17",
+      "transactions": [
+        {
+          "id": "TXN78977233",
+          "type": "CREDIT",
+          "amount": 50000.0,
+          "description": "Account opening deposit",
+          "balance_after": 50000.0,
+          "timestamp": "2026-06-13 04:59:17"
+        }
+      ]
+    }
+  }
+}
